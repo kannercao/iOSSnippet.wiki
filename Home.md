@@ -38,13 +38,13 @@
 
   这里有两种错误类型：
 
-> * 发送了无效的 JSON 数据参数  
+* 发送了无效的 JSON 数据参数  
 ```
   HTTP/1.1 400 Bad Request  
   Content-Length: 35  
   {"message":"解析JSON错误"}  
 ```
-> * JSON中含有错误的数据类型或字段  
+* JSON中含有错误的数据类型或字段  
 ```
   HTTP/1.1 422 Unprocessable Entity  
   Content-Length: 40  
