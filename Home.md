@@ -36,26 +36,25 @@
 
 #### 返回错误
 
-  这里有三种错误类型：
+  这里有两种错误类型：
 
-- 发送了无效的 JSON 数据参数
-  ```
-  	HTTP/1.1 400 Bad Request
-    Content-Length: 35
-
-    {"message":"解析JSON错误"}
-  ```
-
-- JSON中含有错误的数据类型或字段
-  ```
-    HTTP/1.1 422 Unprocessable Entity
-    Content-Length: 40
-
-    {"message":"JSON中有未知的字段或类型"}
-  ```
-
-#### HTTP动词
-
+> * 发送了无效的 JSON 数据参数  
+```  
+  	HTTP/1.1 400 Bad Request  
+    Content-Length: 35  
+  
+    {"message":"解析JSON错误"}  
+```    
+> * JSON中含有错误的数据类型或字段  
+```  
+    HTTP/1.1 422 Unprocessable Entity  
+    Content-Length: 40  
+  
+    {"message":"JSON中有未知的字段或类型"}  
+```  
+  
+#### HTTP动词  
+  
   不同的操作将使用不同的HTTP动词。
 
   动作  | 描述
