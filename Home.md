@@ -42,12 +42,14 @@
 ```
   HTTP/1.1 400 Bad Request  
   Content-Length: 35  
+
   {"message":"解析JSON错误"}  
 ```
 * JSON中含有错误的数据类型或字段  
 ```
   HTTP/1.1 422 Unprocessable Entity  
   Content-Length: 40  
+
   {"message":"JSON中有未知的字段或类型"}  
 ```
   
